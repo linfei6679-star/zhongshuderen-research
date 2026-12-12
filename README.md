@@ -1,6 +1,6 @@
 # 种树的人 · 公司研究
 
-[研究主页](https://zhongshuderen.pages.dev/)　[按公司名称或代码查找](https://zhongshuderen.pages.dev/stocks/directory/)　[全库搜索](https://zhongshuderen.pages.dev/library/)
+[研究主页](https://zhongshuderen.pages.dev/)　[公司目录](COMPANIES.md)　[按公司名称或代码查找](https://zhongshuderen.pages.dev/library/?type=stocks)　[全库搜索](https://zhongshuderen.pages.dev/library/)
 
 作者「种树的人」整理公司、行业、量化和 AI 研究。下列链接指向各篇原文，材料时点与待核问题保留在原文中。
 
@@ -22,8 +22,8 @@
 
 ## 读取与引用
 
-[按简称查询](https://zhongshuderen.pages.dev/stocks/lookup.json?q=成都先导) 或 [按代码查询](https://zhongshuderen.pages.dev/stocks/lookup.json?q=688222) 可直接取得标题、作者、材料日期、研究状态、原文链接和文字版链接。同名档案分开列出，遇到同音提示请再核对证券代码。
+[按简称查询](https://zhongshuderen.pages.dev/library/?q=成都先导) 或 [按代码查询](https://zhongshuderen.pages.dev/library/index.md?q=688222) 可以找到已公开的研究原文。同名档案分开列出，遇到同音字请核对证券代码。
 
-引用时请保留作者、材料日期和研究状态，用返回结果的 `url` 指向固定原文。历史提及和初筛记录均不代表当前投资建议。
+引用时请保留作者、材料日期和研究状态，使用目录中的固定原文链接。历史提及和初筛记录均不代表当前投资建议。
 
-[公司目录文字版](https://zhongshuderen.pages.dev/stocks/directory/index.md) · [完整研究索引](https://zhongshuderen.pages.dev/knowledge-index.json) · [站点地图](https://zhongshuderen.pages.dev/sitemap.xml)
+[公司目录文字版](https://zhongshuderen.pages.dev/library/index.md?type=stocks) · [完整研究索引](https://zhongshuderen.pages.dev/knowledge-index.json) · [站点地图](https://zhongshuderen.pages.dev/sitemap.xml)
